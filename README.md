@@ -1,8 +1,8 @@
 # tiebreak
 
-Which of two object detectors with the same AP50 should you take?
+tiebreak tells which of two object detectors with the same AP50 earns the better error guarantee.
 
-Detectors that tie in AP50 can still differ in what can be promised about their errors. This tool reads the boxes of any detector in the format of COCO and computes
+Detectors with the same AP50 differ in what can be promised about their errors, and one number, S, settles most of these ties, on labelled images and on new images without labels. The tool reads the boxes of any detector in the format of COCO and computes
 
 - **S**, the lowest sum, over all score thresholds, of the share of boxes that are false and the share of objects that are missed, both averaged over the images. It needs only what a COCO evaluation computes;
 - **T**, the smallest tolerance in position, in sides of the detected box, at which one threshold keeps both shares at or below their limits;
