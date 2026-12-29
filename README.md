@@ -61,7 +61,7 @@ Give the annotation file, for example `instances_val2017.json`, as `--objects`, 
 
 ## Recompute the results
 
-Unpack `source_data.zip` from the same address in this folder. `python reproduce.py` finds the ties in AP50 among 59 public detectors, counts how many hide different certificates, and tells how often each number names the better detector.
+Unpack `source_data.zip` from the same address in this folder. `python reproduce.py` finds the ties in AP50 among 59 public detectors, counts how many of them come with different certificates, and tells how often each number names the better detector.
 
 Images, annotations and weights are not included. They come from their owners: [COCO](https://cocodataset.org), [PASCAL VOC](http://host.robots.ox.ac.uk/pascal/VOC/), [BDD100K](https://github.com/SysCV/bdd100k-models), [DIOR-R](https://gcheng-nwpu.github.io/), [DOTA](https://captain-whu.github.io/DOTA/dataset.html) and [COCO-O](https://github.com/alibaba/easyrobust/tree/main/benchmarks/coco_o).
 
